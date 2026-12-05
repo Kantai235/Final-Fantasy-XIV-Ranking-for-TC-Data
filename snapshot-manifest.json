@@ -1,0 +1,634 @@
+{
+  "schema_version": 1,
+  "format": "ffxiv_tc_data_snapshot_v1",
+  "repository": "Kantai235/Final-Fantasy-XIV-Ranking-for-TC-Data",
+  "branch": "main",
+  "content_signature": "e9d4f27ed514dcf70b650e2b8127bf2a1cc581493ae40109e0fc0fed4f8f1a04",
+  "file_count": 123,
+  "total_size_bytes": 3101447456,
+  "source": {
+    "repository": "Kantai235/Final-Fantasy-XIV-Ranking-for-TC",
+    "branch": "main",
+    "commit": "30a82e1039a6ac174c97aefeb258c76fa228fdd8",
+    "event": "workflow_dispatch",
+    "run_id": "47508394211",
+    "run_attempt": 1
+  },
+  "files": [
+    {
+      "path": "data/fun/honey_b_fans.json",
+      "size_bytes": 89146368,
+      "sha256": "37bc59d13cbc6256888e02e1a96a08fa01a4d90b6056a141c64f940dd031861f"
+    },
+    {
+      "path": "data/pages_payload_history.jsonl",
+      "size_bytes": 242546,
+      "sha256": "905b597f32d0f581b3cfed93c2f47afaeeb5ae61d8ee815d0817aafc2c18cdce"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.json",
+      "size_bytes": 13104012,
+      "sha256": "e5abd9e76693e1ee4279ae0e2056c251fdcdab96142a1c4dfba5769e5879c1b3"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.reports/000.json",
+      "size_bytes": 47161066,
+      "sha256": "04ec51dd549dec2b666f7527ff5236b5dac9e9e55327cff53376398c48a52589"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.reports/001.json",
+      "size_bytes": 47082262,
+      "sha256": "fac6be8b4960fb9f2beb0b968b16d0233866a1066e2aa40e1b14f949d852143b"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.reports/002.json",
+      "size_bytes": 47154837,
+      "sha256": "40864050b3485744c40f40d4af47b8f091be7d7ab36bd809a18bd0e0a174e7ea"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.reports/003.json",
+      "size_bytes": 47017267,
+      "sha256": "d28f1a5fd06b58b50c2bd838e8aae961b155e52c97317828aff135654c51bb1d"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.reports/004.json",
+      "size_bytes": 47087708,
+      "sha256": "8c15998b7328a02f091f83b5c66c48d8baa6357dad16e0811ed3655a3736c6bc"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.reports/005.json",
+      "size_bytes": 46828022,
+      "sha256": "b245740aede47cc08e67f66c746a5a7e32351a5b5c69f80d487cba46be0c173b"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.reports/006.json",
+      "size_bytes": 46435330,
+      "sha256": "a0293e622a9814f17beb6f71e95a612369ae4535c9b77b8d011d8dc94dfd343f"
+    },
+    {
+      "path": "data/rankings/chaotic_cloud_of_darkness.reports/007.json",
+      "size_bytes": 26164270,
+      "sha256": "d9132b9348fafc45a88f063a867aaddda1bf243c7fd88c821a41fdfbd8832489"
+    },
+    {
+      "path": "data/rankings/extreme_necron.json",
+      "size_bytes": 6311010,
+      "sha256": "62d1b2a791dd0bd2e9db75b93908208349ac19dcd723462530c66d22a39316df"
+    },
+    {
+      "path": "data/rankings/extreme_necron.reports/000.json",
+      "size_bytes": 40440119,
+      "sha256": "19639daf3a4f4702ce366576a91d640e7651d25c131421bd9e76a8f70de5e3f4"
+    },
+    {
+      "path": "data/rankings/extreme_queen_eternal.json",
+      "size_bytes": 22330037,
+      "sha256": "6c566e0de0b116afbc9acc9003e78878649439cc8d4ae41cdc97849bdffaea49"
+    },
+    {
+      "path": "data/rankings/extreme_queen_eternal.reports/000.json",
+      "size_bytes": 47179618,
+      "sha256": "1ed438c0139aeba0567ed2209cc9d956d56ee1258120a08431321440e2a3edc7"
+    },
+    {
+      "path": "data/rankings/extreme_queen_eternal.reports/001.json",
+      "size_bytes": 47137673,
+      "sha256": "6b10d35d96f5117451c7437d66e1f710d25df880d769a10cdd8b4135995bae84"
+    },
+    {
+      "path": "data/rankings/extreme_queen_eternal.reports/002.json",
+      "size_bytes": 47176562,
+      "sha256": "161c31721c69edc456c6a350e91cb175884d0bf20d0ab06b62d285c4d5c7039c"
+    },
+    {
+      "path": "data/rankings/extreme_queen_eternal.reports/003.json",
+      "size_bytes": 47168293,
+      "sha256": "d9f48aa70275441b211166c4efc21f4c7051998779497ef29cb51a4a395ffddd"
+    },
+    {
+      "path": "data/rankings/extreme_queen_eternal.reports/004.json",
+      "size_bytes": 375962,
+      "sha256": "0461fbb44ca05f6e6ec2f8456f77867a155e9ba52bda02bd8a9fcc3c00f71ad4"
+    },
+    {
+      "path": "data/rankings/extreme_valigarmanda.json",
+      "size_bytes": 18118317,
+      "sha256": "edf982333148aad6a2683f1b7f900c87e27dfa5571f81b4af1280e6afe801e52"
+    },
+    {
+      "path": "data/rankings/extreme_valigarmanda.reports/000.json",
+      "size_bytes": 47165458,
+      "sha256": "ae3a39d56245208d59c31a2aa6a01606cd97aa90fdd154e6d30adee5ce2d49b8"
+    },
+    {
+      "path": "data/rankings/extreme_valigarmanda.reports/001.json",
+      "size_bytes": 47178946,
+      "sha256": "1fd84fd9ee76aca86a549bf29ffe186ab8d71074da5be021cb58def1c00931f8"
+    },
+    {
+      "path": "data/rankings/extreme_valigarmanda.reports/002.json",
+      "size_bytes": 33512108,
+      "sha256": "4193e1f94bffd11974fbd839e6c30be905b19462ae707cf54949b2d4c1e9fdba"
+    },
+    {
+      "path": "data/rankings/extreme_zelenia.json",
+      "size_bytes": 19952981,
+      "sha256": "e6fca3378a6d158662c3f9f4542614d77cd0b6249081b2d83f1c2a766b0f3c92"
+    },
+    {
+      "path": "data/rankings/extreme_zelenia.reports/000.json",
+      "size_bytes": 47167542,
+      "sha256": "6b78afd247d846b61d8a0a7b99f0b7b041e35b6250d7dd55f03f261aa09347c8"
+    },
+    {
+      "path": "data/rankings/extreme_zelenia.reports/001.json",
+      "size_bytes": 47134078,
+      "sha256": "33611767b72881e42ce6d2a1874a5e7336c97ef24bba237f4af15aa1b71c233c"
+    },
+    {
+      "path": "data/rankings/extreme_zelenia.reports/002.json",
+      "size_bytes": 47178950,
+      "sha256": "f22c46db9ef9034dc2039b48113a30cda4227e8ef0683d09e3c59aadb65b6ce1"
+    },
+    {
+      "path": "data/rankings/extreme_zelenia.reports/003.json",
+      "size_bytes": 47165518,
+      "sha256": "6d205b94dbbd4e4decf67bb103d9eb536cb0a85a2e24c57f32acf32bd5c52126"
+    },
+    {
+      "path": "data/rankings/extreme_zelenia.reports/004.json",
+      "size_bytes": 47087921,
+      "sha256": "c9823e03258e7560789b54d8133c928728b51d4d2b56a701f2c8b6013c503c8e"
+    },
+    {
+      "path": "data/rankings/extreme_zelenia.reports/005.json",
+      "size_bytes": 46873040,
+      "sha256": "89bddc4ad98653b5f8b6177f8fbea0bfd5f0c216f4cb1451820176baa4c9a4a3"
+    },
+    {
+      "path": "data/rankings/extreme_zoraal_ja.json",
+      "size_bytes": 18559778,
+      "sha256": "2b7af2835e275cf0bd6a030d47d3fa674e6b4d69efa0ee93023bde3206028f5a"
+    },
+    {
+      "path": "data/rankings/extreme_zoraal_ja.reports/000.json",
+      "size_bytes": 47179869,
+      "sha256": "82a1bb13ee917eb611d90c02352d761b79b4f341c763cf9e16fd1af005c80151"
+    },
+    {
+      "path": "data/rankings/extreme_zoraal_ja.reports/001.json",
+      "size_bytes": 47174669,
+      "sha256": "6022513fb4931ce96689e787296d354e67d15675b71cdf3060d3366ae8f1e310"
+    },
+    {
+      "path": "data/rankings/extreme_zoraal_ja.reports/002.json",
+      "size_bytes": 47149803,
+      "sha256": "4bd5ec988327a4785f11d0a215aab6fe011771e51e27bc08ebb4d137d3c99b7f"
+    },
+    {
+      "path": "data/rankings/extreme_zoraal_ja.reports/003.json",
+      "size_bytes": 56613,
+      "sha256": "5b4d85147d79b80347fbf67ab491f24afec87a033fcc47f2df27ad24c3edbe0d"
+    },
+    {
+      "path": "data/rankings/README.md",
+      "size_bytes": 5250,
+      "sha256": "183e8068db271ec4e5e72edb4a0bb87e3e32da491cffcdfb299efd4b9e07bc9c"
+    },
+    {
+      "path": "data/rankings/savage_m1s.json",
+      "size_bytes": 20252957,
+      "sha256": "f6463344f6e54eb571c69a570609d2e4caa3562252df712ea645a9b2cba6ad75"
+    },
+    {
+      "path": "data/rankings/savage_m1s.reports/000.json",
+      "size_bytes": 47183168,
+      "sha256": "afe44f861ae2c099a7d53616acc9e0b8dc45cdf5688bdb0fc86163947ad6901f"
+    },
+    {
+      "path": "data/rankings/savage_m1s.reports/001.json",
+      "size_bytes": 47184935,
+      "sha256": "e2f660cea40afe838a77b184e01d33fafe3c3a546e6620f1bc3aa8f0e88bb38d"
+    },
+    {
+      "path": "data/rankings/savage_m1s.reports/002.json",
+      "size_bytes": 4161038,
+      "sha256": "81ac744fe14c5bd5e1ee9a537a55bfc33e415e0ea4049b05b41dc9b7667893ac"
+    },
+    {
+      "path": "data/rankings/savage_m2s.json",
+      "size_bytes": 17722380,
+      "sha256": "0477e96a843569ed2ba86a3d67244844fe4facb9cc1fc1d39362949e03e93a18"
+    },
+    {
+      "path": "data/rankings/savage_m2s.reports/000.json",
+      "size_bytes": 47181649,
+      "sha256": "13c7b514965a1bcc21248a96836ba11b1f525b4d5af137d5b2dad40145adfdaf"
+    },
+    {
+      "path": "data/rankings/savage_m2s.reports/001.json",
+      "size_bytes": 46473454,
+      "sha256": "2940119fb250f251238be981b82b4e2f2537b44ebc48aa8d71a1df566446c603"
+    },
+    {
+      "path": "data/rankings/savage_m3s.json",
+      "size_bytes": 15392213,
+      "sha256": "df1cc8e3cb968aedf68f999fa9221156de15b64c809b894763f21a266c82f961"
+    },
+    {
+      "path": "data/rankings/savage_m3s.reports/000.json",
+      "size_bytes": 47180302,
+      "sha256": "4ed7a4a0439db7234b46b3bb8a49059739a668b492e56a5cf0479e89cd84ff44"
+    },
+    {
+      "path": "data/rankings/savage_m3s.reports/001.json",
+      "size_bytes": 39388041,
+      "sha256": "db8832808e0fc982e96ee63feb8f2bc557f46ec3d96f885505cf3d4539adeaf9"
+    },
+    {
+      "path": "data/rankings/savage_m4s.json",
+      "size_bytes": 15499572,
+      "sha256": "8cf3f25a1691c9c9c509c97a1ce494f03778979ad01ad1d8c7c0cb0caf0509b3"
+    },
+    {
+      "path": "data/rankings/savage_m4s.reports/000.json",
+      "size_bytes": 47179092,
+      "sha256": "c3dd1e379bb3bb01b9576fb8ae331852e225c45ca0284e801c2367650597a33f"
+    },
+    {
+      "path": "data/rankings/savage_m4s.reports/001.json",
+      "size_bytes": 47183944,
+      "sha256": "a6922237f34ba9138bc559f3aa3bd3646e5503912db28c15a93f1f7edcd446ff"
+    },
+    {
+      "path": "data/rankings/savage_m4s.reports/002.json",
+      "size_bytes": 4884846,
+      "sha256": "2d29897220c282ede48c74c0cec5011f57be390b4844e1023e610f35417f89c6"
+    },
+    {
+      "path": "data/rankings/savage_m5s.json",
+      "size_bytes": 14624532,
+      "sha256": "e7c3cf3a67e6cb28501909ef8bc668d8b05d5a1d228706d4b9749e74c5e99f71"
+    },
+    {
+      "path": "data/rankings/savage_m5s.reports/000.json",
+      "size_bytes": 47177153,
+      "sha256": "c8c399af6017a18165e4658f69e270a1933b9988d0a0dd6d7e2eb81dc622be1d"
+    },
+    {
+      "path": "data/rankings/savage_m5s.reports/001.json",
+      "size_bytes": 47180732,
+      "sha256": "aea64ed9aaea89b87a778f07cc1bd79adbea56958a20d102f0ad6771248afe29"
+    },
+    {
+      "path": "data/rankings/savage_m5s.reports/002.json",
+      "size_bytes": 25635141,
+      "sha256": "d3855befd52174d756da6ec9c3bc6dc9107e96544d6fec67e7d9a1b34b40745c"
+    },
+    {
+      "path": "data/rankings/savage_m6s.json",
+      "size_bytes": 11822584,
+      "sha256": "091699af3d4f05db0dbdb59a272ebd62e0f3b767bf5ac7a4007c1fd6cf90f86d"
+    },
+    {
+      "path": "data/rankings/savage_m6s.reports/000.json",
+      "size_bytes": 47179350,
+      "sha256": "14551e6a0406ea464d338cacbfdf90822c5c1993ce8e481057c400b90e133ed8"
+    },
+    {
+      "path": "data/rankings/savage_m6s.reports/001.json",
+      "size_bytes": 47174486,
+      "sha256": "88cffeff49056aa10c3f91ece8da1a2ce2a91ffb833e70509395e68201eb6c40"
+    },
+    {
+      "path": "data/rankings/savage_m6s.reports/002.json",
+      "size_bytes": 28551778,
+      "sha256": "d39e0a0ac693b0b94d990f0d9b68c8a82f57ef54fdbd4462833d99ab0be88279"
+    },
+    {
+      "path": "data/rankings/savage_m7s.json",
+      "size_bytes": 10499879,
+      "sha256": "8d1ff80e47c93aa1149d2e31703d38eef4d287f18ffad03f3cd6d9124821b588"
+    },
+    {
+      "path": "data/rankings/savage_m7s.reports/000.json",
+      "size_bytes": 47182699,
+      "sha256": "cbf426ce543079740e3411fa172ade602010ef508a7b55ceb82b527c5883dc27"
+    },
+    {
+      "path": "data/rankings/savage_m7s.reports/001.json",
+      "size_bytes": 47183740,
+      "sha256": "c56cbacdbed5134d4a209be7af426735cb60f53449c8caee5a4938f3134a0c9d"
+    },
+    {
+      "path": "data/rankings/savage_m7s.reports/002.json",
+      "size_bytes": 6027448,
+      "sha256": "4196e64ea1555bf11e7c12f7698f3beeaf4296b2fbf5161cbea3f942e1335db1"
+    },
+    {
+      "path": "data/rankings/savage_m8s.json",
+      "size_bytes": 7804737,
+      "sha256": "63a0058394e139bc9ab846b32254607182d2ad56ba422a6a282ef0cc4bef9869"
+    },
+    {
+      "path": "data/rankings/savage_m8s.reports/000.json",
+      "size_bytes": 47181926,
+      "sha256": "e4dd1c2f1dc712de2efea06e4fe227e83969944004f2ace9377f51ca3190f39c"
+    },
+    {
+      "path": "data/rankings/savage_m8s.reports/001.json",
+      "size_bytes": 26912885,
+      "sha256": "991af49c42d4766d21a60e842c7f28a6209d5f719c79927d588a3f8e13bde722"
+    },
+    {
+      "path": "data/rankings/ultimate_alexander.json",
+      "size_bytes": 7226016,
+      "sha256": "51aa41bcca9a5d29b1b92c8aadc681a4b847ef2a9d005b0e4bcfefa6063713f4"
+    },
+    {
+      "path": "data/rankings/ultimate_alexander.reports/000.json",
+      "size_bytes": 47175800,
+      "sha256": "ee9178f75e7aa83cdd3b253ccac7f1f954797c15cb5a538d1d356d130415f037"
+    },
+    {
+      "path": "data/rankings/ultimate_alexander.reports/001.json",
+      "size_bytes": 5626210,
+      "sha256": "51ab6782894982463328080499109b7c76e5e55734cc844ea4a7e96acd54d7a3"
+    },
+    {
+      "path": "data/rankings/ultimate_bahamut.json",
+      "size_bytes": 1066201,
+      "sha256": "6940df3c017fc3387e7fc1af3f703e6242b379b7c94ee51904076b46d1146940"
+    },
+    {
+      "path": "data/rankings/ultimate_bahamut.reports/000.json",
+      "size_bytes": 4495477,
+      "sha256": "1a35bc0dc81d0c549a96d34f05bd5afc3c456e673f969058a1fbacb6b8fc80d6"
+    },
+    {
+      "path": "data/rankings/ultimate_dragonsong.json",
+      "size_bytes": 1096443,
+      "sha256": "70973b12338b6a12e754dc549a4e9a8fdba8afe95298e83af9f51508bf19ea81"
+    },
+    {
+      "path": "data/rankings/ultimate_dragonsong.reports/000.json",
+      "size_bytes": 5556766,
+      "sha256": "6ea7b95001f30083b68f9d291c062a240ac9b11175f13df6cbbc75ad3b41a95a"
+    },
+    {
+      "path": "data/rankings/ultimate_futures_rewritten.json",
+      "size_bytes": 2861695,
+      "sha256": "2b14cbea79eadf6db2628b261045ea7e073a87808293d19bf2fcba25a6eb88e4"
+    },
+    {
+      "path": "data/rankings/ultimate_futures_rewritten.reports/000.json",
+      "size_bytes": 19280159,
+      "sha256": "988412c98995525636970b1eef4e34f5b483298a7ca5dac03dcb881d66799a69"
+    },
+    {
+      "path": "data/rankings/ultimate_omega.json",
+      "size_bytes": 1157259,
+      "sha256": "55ac143025b876e75ec852e008b9716b50a16d23c797d47a14463037c950c64e"
+    },
+    {
+      "path": "data/rankings/ultimate_omega.reports/000.json",
+      "size_bytes": 7508687,
+      "sha256": "a4540138a8fbee686e0cefa5d398510ccdbcb7b0b5dff80c9df77f1a73e00af8"
+    },
+    {
+      "path": "data/rankings/ultimate_ultima_weapon.json",
+      "size_bytes": 9593506,
+      "sha256": "ee46bf5b1beff8084e303face10efe8299d7a3b4c522edad2c3806fc7186753b"
+    },
+    {
+      "path": "data/rankings/ultimate_ultima_weapon.reports/000.json",
+      "size_bytes": 38138146,
+      "sha256": "236993674d6c1e1d4029461a333bfc297b7c871cf529f642cb7a49677e528cbc"
+    },
+    {
+      "path": "data/rankings/unreal_byakko.json",
+      "size_bytes": 29629160,
+      "sha256": "7e38d480999dbc390a4384fcab569c35885fd8267d5bf60b23590abde67d8de3"
+    },
+    {
+      "path": "data/rankings/unreal_byakko.reports/000.json",
+      "size_bytes": 47162074,
+      "sha256": "02d5dd14a3922244365b3a9488125d2c5d8fe3365f7826e8154c0ba371e7f596"
+    },
+    {
+      "path": "data/rankings/unreal_byakko.reports/001.json",
+      "size_bytes": 47162545,
+      "sha256": "a346257896f4ae10bdbf18e3172f0390132d611bac831e91068476b882409027"
+    },
+    {
+      "path": "data/rankings/unreal_byakko.reports/002.json",
+      "size_bytes": 38602136,
+      "sha256": "cd27a090b56f671d98906236646a8f28edcfee59904bfdd704d02fbd0f386b97"
+    },
+    {
+      "path": "data/rankings/unreal_seiryu.json",
+      "size_bytes": 7032452,
+      "sha256": "31a33977ab2f6a44c6e1565b08e66b0aaeec560ad2d5e306da615498f4418d03"
+    },
+    {
+      "path": "data/rankings/unreal_seiryu.reports/000.json",
+      "size_bytes": 17505815,
+      "sha256": "6cfde83182393108b9cfe7d4ba9b09d8f1a440620143bb241c8a1cbac71fb802"
+    },
+    {
+      "path": "data/rankings/unreal_suzaku.json",
+      "size_bytes": 20279880,
+      "sha256": "9d84a491a7760fca74f4bd51ac14e3ca4eabac6c5f31ac36add112bddd1084ba"
+    },
+    {
+      "path": "data/rankings/unreal_suzaku.reports/000.json",
+      "size_bytes": 47179280,
+      "sha256": "4036cb1b131e890ce19daec1a46cde8f69948c7539f6d752e04c30dc4a772c9d"
+    },
+    {
+      "path": "data/rankings/unreal_suzaku.reports/001.json",
+      "size_bytes": 47181875,
+      "sha256": "197e4d79a50a64b0756834be8ced81594abb686b16e111bccf41362efd5725bf"
+    },
+    {
+      "path": "data/rankings/unreal_suzaku.reports/002.json",
+      "size_bytes": 47183546,
+      "sha256": "54f9216121c84b49b5aa7dfdc15204a4938b95874fc1aaec6adad86143bf3600"
+    },
+    {
+      "path": "data/rankings/unreal_suzaku.reports/003.json",
+      "size_bytes": 3997749,
+      "sha256": "40fa6fff9cb48f8cdbcae79982e21a25451ff029bb168d9ae37496a9a62e4053"
+    },
+    {
+      "path": "data/state.json",
+      "size_bytes": 91270,
+      "sha256": "0c91ce3b26703992cf4d73b34b25580371bbfc54c80a670ded775499c3ca62ae"
+    },
+    {
+      "path": "data/state/checked_reports/chaotic_cloud_of_darkness.json",
+      "size_bytes": 1375704,
+      "sha256": "5ed55d44a7f2f7abfcac1cb7a9c32a46be9a9a9f675410f3a1f34f0ee55a1a1b"
+    },
+    {
+      "path": "data/state/checked_reports/extreme_necron.json",
+      "size_bytes": 1603600,
+      "sha256": "b91827db3ca83fdeabc223dbb63a2b9f498777e61b86dba900758fe7f8d3ff23"
+    },
+    {
+      "path": "data/state/checked_reports/extreme_queen_eternal.json",
+      "size_bytes": 10311138,
+      "sha256": "e0b38a151277d7b845cf6fb267425f5d85ec9ddcf2837821df1e9482d53ff4ff"
+    },
+    {
+      "path": "data/state/checked_reports/extreme_valigarmanda.json",
+      "size_bytes": 9408470,
+      "sha256": "92c3b8f44ea212a7bc428b4e5d672f0ebbbc339bba9876eb443dd628f8e1d7fc"
+    },
+    {
+      "path": "data/state/checked_reports/extreme_zelenia.json",
+      "size_bytes": 4457956,
+      "sha256": "0cbfdbfd3b1c2b974be86e34679e79e34011103c9acb5d5709f1fa62feb3707b"
+    },
+    {
+      "path": "data/state/checked_reports/extreme_zoraal_ja.json",
+      "size_bytes": 9414951,
+      "sha256": "6ffee539ed78092c930b062ed7599aaf91adf502771ae732e5ed99e7acb3c76b"
+    },
+    {
+      "path": "data/state/checked_reports/savage_m1s.json",
+      "size_bytes": 8291837,
+      "sha256": "de1ae87eb3cd9db0c674b2761f2687fa9dc7cbec99077ce9d719d8c6aa242b85"
+    },
+    {
+      "path": "data/state/checked_reports/savage_m2s.json",
+      "size_bytes": 8263120,
+      "sha256": "d4c50e41aa782d8025d550ed9f8196d0aea5119a653d9537acab6529f0e75616"
+    },
+    {
+      "path": "data/state/checked_reports/savage_m3s.json",
+      "size_bytes": 8235686,
+      "sha256": "465f2ebf06545406d5e5423bc7afe44e614efdf7321d91aedd7f9e13e43125c4"
+    },
+    {
+      "path": "data/state/checked_reports/savage_m4s.json",
+      "size_bytes": 8252075,
+      "sha256": "df89e1c0fbe4d9e6a0dc70e2aa0c159b3e336d99abbedacc1fb3515f6e5ad555"
+    },
+    {
+      "path": "data/state/checked_reports/savage_m5s.json",
+      "size_bytes": 4773423,
+      "sha256": "c5d455ceac222ec44c6b79a13114eb9f410f8f33c1622b5b184b2c588449c0b2"
+    },
+    {
+      "path": "data/state/checked_reports/savage_m6s.json",
+      "size_bytes": 4749602,
+      "sha256": "5a8c64e6deab6ad75187b112969773142398e847af834ec87df96eb9786d0778"
+    },
+    {
+      "path": "data/state/checked_reports/savage_m7s.json",
+      "size_bytes": 4733698,
+      "sha256": "d94983b896db312a7a69f6af217e802f63102c83fd53e4da6a5c2572868e219f"
+    },
+    {
+      "path": "data/state/checked_reports/savage_m8s.json",
+      "size_bytes": 4709601,
+      "sha256": "b161730c4a2918fbf6198260eca7c0b198885420726fc7dcd44c6869546196fa"
+    },
+    {
+      "path": "data/state/checked_reports/ultimate_alexander.json",
+      "size_bytes": 44972571,
+      "sha256": "2c4af996afd834ace52d4f7105c894046b9ad93c491f92edc5756ffd773da493"
+    },
+    {
+      "path": "data/state/checked_reports/ultimate_bahamut.json",
+      "size_bytes": 44905955,
+      "sha256": "466ede23485811f0c89b1d8b5e6ae762088e57a6a8efa11cd3b420d378a2414c"
+    },
+    {
+      "path": "data/state/checked_reports/ultimate_dragonsong.json",
+      "size_bytes": 44914280,
+      "sha256": "36b80d6dcaf79dd8d6c6eed2122bf0539d7d389251ce4582d3267ebf8c323d3b"
+    },
+    {
+      "path": "data/state/checked_reports/ultimate_futures_rewritten.json",
+      "size_bytes": 12292993,
+      "sha256": "3f69cd86686ad9c9f970863d154a8757eceb87bc922a32120bcec4b43f6bec00"
+    },
+    {
+      "path": "data/state/checked_reports/ultimate_omega.json",
+      "size_bytes": 44914619,
+      "sha256": "5dc8b6933ffb0cacaaca4a2197ecaa490b1ad82a97b30b128eeca297f80ac025"
+    },
+    {
+      "path": "data/state/checked_reports/ultimate_ultima_weapon.json",
+      "size_bytes": 44957179,
+      "sha256": "9857f708ed95ebfb8e61f2173e84c5a29823cab650ba0712d3dfef904f9815f8"
+    },
+    {
+      "path": "data/state/checked_reports/unreal_byakko.json",
+      "size_bytes": 4039508,
+      "sha256": "4c1c5e40bea541d890ce77e28a875c674dc662b9ae1b3c6f502a858a87de2a61"
+    },
+    {
+      "path": "data/state/checked_reports/unreal_seiryu.json",
+      "size_bytes": 378009,
+      "sha256": "3c304858cfa2b42fb2686c3d1120832584aa9a0a1f76a3864e233539121ef64d"
+    },
+    {
+      "path": "data/state/checked_reports/unreal_suzaku.json",
+      "size_bytes": 3530118,
+      "sha256": "25e0a8f9eff87b4eec9802c9d9068fe864784a72d68d0adf0fa9a0e3e8cc9816"
+    },
+    {
+      "path": "data/update_status.json",
+      "size_bytes": 464,
+      "sha256": "d9a31f62165905b5a3ca54ef4f26e5a0302feee236a0857fe39945b6daef7f1d"
+    },
+    {
+      "path": "public/data/activity.json",
+      "size_bytes": 822213,
+      "sha256": "411ecc0ab04b2871a9db063d4815f8388aa9dcc7778e252f491fadec8d874118"
+    },
+    {
+      "path": "public/data/announcements.json",
+      "size_bytes": 11400,
+      "sha256": "f182b5c687465d8a0c7b8052ed40b5bd499a7baf57714d41e190801892ed1b8b"
+    },
+    {
+      "path": "public/data/encounters.json",
+      "size_bytes": 8546,
+      "sha256": "e2b96fc4400b81a4604cd20c8d52c57b0db4892e965faf96cbd806bfecfd6539"
+    },
+    {
+      "path": "public/data/fun/honey_b_fans.json",
+      "size_bytes": 389014,
+      "sha256": "6cfa8a179712e388f89daf84321120c680955048a2f4160e1e3a944eacd3f932"
+    },
+    {
+      "path": "public/data/global_stats.json",
+      "size_bytes": 6353731,
+      "sha256": "bb485bec9ea46d06b9f13db2dcce6a29ef4b1e96c667f9e97eccc845a0097b3f"
+    },
+    {
+      "path": "public/data/report_status_index.json",
+      "size_bytes": 11507334,
+      "sha256": "92402e021284b490953f4ae0986775067df115e29bd754abefdcbb7bf49c8ac4"
+    },
+    {
+      "path": "public/data/server_compare.json",
+      "size_bytes": 808899,
+      "sha256": "ba9960beb2520931fd97fcf806fcc07425feaac43d503e73045773589453a14e"
+    },
+    {
+      "path": "public/data/team_rankings.json",
+      "size_bytes": 11058152,
+      "sha256": "d082dd0b1f850a3ec6028d332eef0cf9c0a7517944f4c5551315a2365aceaa65"
+    },
+    {
+      "path": "public/data/update_status.json",
+      "size_bytes": 999,
+      "sha256": "fe89bdca67217ef65abd2ae19519ada46cd3493e56d7983e519ab4b75e9abf72"
+    }
+  ]
+}

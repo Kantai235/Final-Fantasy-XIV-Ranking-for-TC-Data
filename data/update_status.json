@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "updated_at_iso": "2026-12-05T12:15:49.188Z",
+  "event": "workflow_dispatch",
+  "branch": "main",
+  "head_sha": "30a82e1039a6ac174c97aefeb258c76fa228fdd8",
+  "run_id": "47508394211",
+  "run_attempt": 1,
+  "run_url": "https://github.com/Kantai235/Final-Fantasy-XIV-Ranking-for-TC/actions/runs/47508394211",
+  "rankings_updated_at_iso": "2026-12-05T11:59:55.167000+00:00",
+  "total_character_count": 16789,
+  "total_entry_count": 867848
+}
